@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "duckcrates",
+  "version": "${version}",
+  "name": "Duck Crates",
+  "description": "Crates and keys: shulker crates that hold kit shulkers, opened with keys earned from playtime. Server-side only.",
+  "authors": ["Duck"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": { "main": ["com.duck.crates.DuckCrates"] },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
