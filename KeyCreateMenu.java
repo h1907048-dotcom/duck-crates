@@ -63,7 +63,7 @@ public class KeyCreateMenu extends AbstractContainerMenu {
                 }
                 DuckStorage.keys.put(keyId, new KeyDef(keyId, crate, it.getItem(), crate + " Key"));
                 DuckStorage.save();
-                player.closeContainer(); // removed() hands the placed item back
+                sp.closeContainer(); // removed() hands the placed item back
                 Keys.msg(sp, "Created key '" + keyId + "' for crate '" + crate + "'. Give it with /duck keys give " + keyId, ChatFormatting.GREEN);
             }
             return;
