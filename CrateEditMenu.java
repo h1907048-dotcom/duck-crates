@@ -50,7 +50,7 @@ public class CrateEditMenu extends AbstractContainerMenu {
                 crate.requiresKey = !crate.requiresKey;
                 refresh();
             } else if (slotId == LINK && player instanceof ServerPlayer sp) {
-                player.closeContainer(); // saves via removed()
+                sp.closeContainer(); // saves via removed()
                 Keys.give(sp, Keys.makeLinkRod(crate.id));
                 Keys.msg(sp, "Right-click the block you want to link to crate '" + crate.id + "' with the breeze rod.", ChatFormatting.AQUA);
             }
